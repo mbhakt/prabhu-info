@@ -1,0 +1,25 @@
+{
+  "overview": "Premium corporate website for Prabhu Info, a software development company based in Mangalore, India, featuring all sections from hero to contact with modern glassmorphism design.",
+  "features": [
+    "Sticky animated navbar with mobile hamburger menu",
+    "Hero section with animated counters and gradient background",
+    "Services showcase with 11 animated cards",
+    "Portfolio with category filtering and modal previews",
+    "Auto-sliding testimonials carousel",
+    "7-step animated process timeline",
+    "Contact form with backend storage",
+    "Technology stack marquee animation",
+    "Industries grid, Why Choose Us, and Footer sections",
+    "Scroll progress indicator, back-to-top, particle background, cursor glow"
+  ],
+  "category": "corporate-website",
+  "tags": [
+    "software-agency",
+    "corporate",
+    "glassmorphism",
+    "animations",
+    "india",
+    "mangalore"
+  ],
+  "last_updated": "2026-05-23T05:16:44.357Z"
+}

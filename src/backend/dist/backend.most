@@ -1,0 +1,17 @@
+// Version: 1.0.0
+type EnquiryId__725916881 = Nat;
+type Enquiry__302813802 =
+  {
+    company : Text;
+    email : Text;
+    id : EnquiryId__725916881;
+    message : Text;
+    name : Text;
+    phone : Text;
+    serviceRequired : Text;
+    timestamp : Int
+  };
+actor {
+  stable enquiriesState :
+    {var items : [Enquiry__302813802]; var nextId : Nat}
+};

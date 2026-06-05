@@ -1,0 +1,11 @@
+type SubmitResult = 
+ variant {
+   err: text;
+   ok: EnquiryId;
+ };
+type EnquiryId = nat;
+service : {
+  getEnquiryCount: () -> (nat) query;
+  submitEnquiry: (name: text, phone: text, email: text, company: text,
+   "service": text, message: text) -> (SubmitResult);
+}
